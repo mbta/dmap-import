@@ -30,6 +30,7 @@ from .agg_hourly_entry_exit_count import AggHourlyEntryExitCount
 from .agg_total_boardings_month_mode import AggTotalBoardingsMonthMode
 from .citation import Citation
 from .device_event import DeviceEvents
+from .inspection import Inspection
 from .sale_transaction import SaleTransaction
 from .use_transaction_location import UseTransactionalLocation
 from .use_transaction_longitudinal import UseTransactionalLongitudinal
